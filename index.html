@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Du willst es wissen?</title>
+<style>
+  @font-face {
+    font-family: 'Playfair Display';
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url('fonts/playfair-display-700.woff2') format('woff2');
+  }
+
+  :root {
+    --bg: #fafaf8;
+    --text: #121212;
+    --muted: #6e6c66;
+    --accent: #e8203b;
+    --line: #121212;
+    --line-soft: #d8d6cf;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { -webkit-text-size-adjust: 100%; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  main {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  header {
+    padding: 20vh 0 10vh;
+    border-bottom: 3px solid var(--line);
+  }
+
+  h1 {
+    margin: 0 0 0.4em;
+    font-size: clamp(2.4rem, 10vw, 4rem);
+    font-weight: 900;
+    line-height: 0.95;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+  }
+
+  header p {
+    margin: 0;
+    font-size: clamp(1.1rem, 4vw, 1.4rem);
+    font-weight: 600;
+    color: var(--accent);
+  }
+
+  .register {
+    padding: 10vh 0 4vh;
+  }
+
+  .entry {
+    border-bottom: 2px solid var(--line-soft);
+  }
+
+  .entry:first-child {
+    border-top: 2px solid var(--line-soft);
+  }
+
+  summary {
+    list-style: none;
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+    padding: 22px 0;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 1.05rem;
+  }
+
+  summary::-webkit-details-marker { display: none; }
+
+  summary::marker { content: ""; }
+
+  .tag {
+    font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+    font-size: 0.78rem;
+    font-weight: 500;
+    color: var(--muted);
+    flex-shrink: 0;
+    padding-top: 3px;
+  }
+
+  .title {
+    flex: 1;
+  }
+
+  .toggle {
+    font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+    font-size: 1.3rem;
+    font-weight: 400;
+    color: var(--accent);
+    flex-shrink: 0;
+  }
+
+  details[open] .toggle { transform: rotate(45deg); }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .toggle { display: inline-block; transition: transform 0.15s ease; }
+  }
+
+  .answers {
+    margin: 0 0 26px;
+    padding: 0;
+    list-style: none;
+  }
+
+  .answers li {
+    padding: 12px 0 12px 28px;
+    border-top: 1px solid var(--line-soft);
+    font-size: 1.05rem;
+  }
+
+  .answers li:first-child { border-top: none; }
+
+  .answers a {
+    color: var(--accent);
+    text-decoration-thickness: 2px;
+  }
+
+  summary:focus-visible,
+  a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+
+  footer {
+    padding: 8vh 0 14vh;
+    text-align: center;
+  }
+
+  footer .line1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 8vw, 3rem);
+    font-weight: 700;
+    font-style: normal;
+    letter-spacing: 0;
+    margin: 0 0 0.3em;
+  }
+
+  footer .line2 {
+    color: var(--muted);
+    font-size: 0.95rem;
+    margin: 0.2em 0;
+  }
+
+  .legal {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 24px 24px 40px;
+    border-top: 1px solid var(--line-soft);
+    text-align: center;
+  }
+
+  .legal p {
+    color: var(--muted);
+    font-size: 0.78rem;
+    line-height: 1.6;
+    margin: 0;
+  }
+</style>
+</head>
+<body>
+<main>
+
+  <header>
+    <h1>Du willst es wissen?</h1>
+    <p>Okay. Aber du wolltest es so.</p>
+  </header>
+
+  <div class="register">
+
+    <details class="entry">
+      <summary><span class="tag">01</span><span class="title">"Was warst du vorher? Bist du eigentlich echt?"</span><span class="toggle">+</span></summary>
+      <ul class="answers">
+        <li>Ich bin zwar eine Frau, hab trotzdem mehr Eier in der Hose als du.</li>
+      </ul>
+    </details>
+
+    <details class="entry">
+      <summary><span class="tag">02</span><span class="title">Körper- und OP-Fragen</span><span class="toggle">+</span></summary>
+      <ul class="answers">
+        <li>Gute Frage. Hier die <a href="https://lmgtfy.com/?q=Wieso+nerve+ich+fremde+Menschen+mit+meinen+dummen+Fragen%3F" target="_blank" rel="noopener">Antwort</a>.</li>
+      </ul>
+    </details>
+
+    <details class="entry">
+      <summary><span class="tag">03</span><span class="title">"Aber du siehst doch aus wie..."</span><span class="toggle">+</span></summary>
+      <ul class="answers">
+        <li>Danke fürs Feedback, hab nicht gefragt.</li>
+      </ul>
+    </details>
+
+    <details class="entry">
+      <summary><span class="tag">04</span><span class="title">Dating- und Beziehungsfragen</span><span class="toggle">+</span></summary>
+      <ul class="answers">
+        <li>Dein Vater kann echt gut sucken.</li>
+        <li>Nächste Frage. Oder besser: keine.</li>
+      </ul>
+    </details>
+
+    <details class="entry">
+      <summary><span class="tag">05</span><span class="title">Toilette / "Aber biologisch gesehen..."</span><span class="toggle">+</span></summary>
+      <ul class="answers">
+        <li>Biologisch gesehen bist du gerade übergriffig. Schon gewusst?</li>
+        <li>Ich muss pinkeln, nicht dir irgendwas erklären.</li>
+      </ul>
+    </details>
+
+    <details class="entry">
+      <summary><span class="tag">06</span><span class="title">"Ich frag ja nur aus Interesse"</span><span class="toggle">+</span></summary>
+      <ul class="answers">
+        <li>Interesse ist keine Genehmigung.</li>
+        <li>Außerdem: Benutz Google, ich bin niemandes persönliche Assistentin.</li>
+      </ul>
+    </details>
+
+    <details class="entry">
+      <summary><span class="tag">07</span><span class="title">"Erklär mir mal, wie das alles funktioniert"</span><span class="toggle">+</span></summary>
+      <ul class="answers">
+        <li>Probiers selbst aus, dann weißt du's.</li>
+      </ul>
+    </details>
+
+    <details class="entry">
+      <summary><span class="tag">08</span><span class="title">Falsche Pronomen</span><span class="toggle">+</span></summary>
+      <ul class="answers">
+        <li>Deine Lernkurve ist eine Gerade. Das merken alle, nur du nicht.</li>
+        <li>Ich dreh deine Pronomen jetzt einfach auch um, Mausi.</li>
+      </ul>
+    </details>
+
+    <details class="entry">
+      <summary><span class="tag">09</span><span class="title">"Aber du bist doch zu hübsch/männlich/whatever, um trans zu sein"</span><span class="toggle">+</span></summary>
+      <ul class="answers">
+        <li>Na Schatzi, ich bin nur zu hübsch für dich. Sorry not sorry.</li>
+      </ul>
+    </details>
+
+    <details class="entry">
+      <summary><span class="tag">10</span><span class="title">"Gott hat dich doch als ... erschaffen"</span><span class="toggle">+</span></summary>
+      <ul class="answers">
+        <li>Und dich als unsensiblen Vollidioten.</li>
+      </ul>
+    </details>
+
+  </div>
+
+  <footer>
+    <p class="line1">Kapiert? Dann verpiss dich.</p>
+    <p class="line2">Und hör auf fremden Menschen auf den Nerv zu gehen.</p>
+  </footer>
+
+</main>
+
+<div class="legal">
+  <p>Diese Seite ist privat und nicht-kommerziell, kein Impressum nach § 5 DDG erforderlich. Es werden keine Cookies und keine Analyse- oder Tracking-Tools eingesetzt. Beim Hosting fallen automatisch Standard-Server-Logs (u. a. IP-Adresse) an. Das ist technisch bei jedem Webhosting üblich.</p>
+</div>
+
+</body>
+</html>
